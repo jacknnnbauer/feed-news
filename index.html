@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-view="paper">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -153,6 +153,67 @@
         h1 .title-sep { display: none; }
         h1 .title-date { display: block; }
       }
+
+      .switches { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: flex-end; }
+      .article-top .switches { margin-top: 1rem; }
+      .article-top .switches .lang-switch { margin-top: 0; }
+      button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      /* ===== 卡片版（Adrian 上传的卡片格式，仅卡片版生效） ===== */
+      html[data-view="card"] { --card-r: 16px; --lift: 0 1px 2px rgba(60,48,20,.05); --lift-hover: 0 10px 28px rgba(60,48,20,.12); }
+      @media (prefers-color-scheme: dark) { html[data-view="card"] { --lift: none; --lift-hover: 0 10px 28px rgba(0,0,0,.5); } }
+      html[data-view="card"] main.front { max-width: 80rem; padding: 0 1.5rem 5rem; }
+      html[data-view="card"] main.article { max-width: 60rem; padding: 0 1.5rem 5rem; }
+      html[data-view="card"] .card { position: relative; display: flex; flex-direction: column; min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--card-r); box-shadow: var(--lift); padding: 1.5rem; }
+      html[data-view="card"] .card.go { transition: border-color .15s, box-shadow .15s; }
+      html[data-view="card"] .card.go:hover { border-color: var(--accent); box-shadow: var(--lift-hover); }
+      html[data-view="card"] .card.go .open { display: block; width: 100%; text-align: left; }
+      html[data-view="card"] .card.go .open::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+      html[data-view="card"] .card.go .open:focus-visible { outline: none; }
+      html[data-view="card"] .card.go .open:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 3px; }
+      html[data-view="card"] .card .src-links { position: relative; z-index: 1; margin-top: auto; padding-top: .75rem; align-self: flex-start; }
+      html[data-view="card"] .clamp2, html[data-view="card"] .clamp3, html[data-view="card"] .clamp4 { display: -webkit-box !important; -webkit-box-orient: vertical; overflow: hidden; }
+      html[data-view="card"] .clamp2 { -webkit-line-clamp: 2; } html[data-view="card"] .clamp3 { -webkit-line-clamp: 3; } html[data-view="card"] .clamp4 { -webkit-line-clamp: 4; }
+      html[data-view="card"] h1, html[data-view="card"] h2, html[data-view="card"] h3 { text-wrap: pretty; }
+      html[data-view="card"] section.hero { padding-top: 1.5rem; }
+      html[data-view="card"] .hero-date { margin-bottom: 1rem; letter-spacing: .1em; font-size: .8125rem; }
+      html[data-view="card"] .card.lead { padding: clamp(1.5rem, 4vw, 3rem); }
+      html[data-view="card"] .card.lead .hero-btn { padding-top: 0; }
+      html[data-view="card"] .grid-head { margin: 2.5rem 0 1rem; font-family: var(--serif); font-size: 1.25rem; font-weight: 900; }
+      html[data-view="card"] .oi-grid { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)) !important; gap: 1rem; column-gap: 1rem !important; }
+      html[data-view="card"] .outlets-index { margin-top: 0; border-top: 0; }
+      html[data-view="card"] .oi-row, html[data-view="card"] .oi-row:last-child { padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--card-r); background: var(--surface); box-shadow: var(--lift); transition: border-color .15s, box-shadow .15s; }
+      html[data-view="card"] .oi-row:hover { border-color: var(--accent) !important; box-shadow: var(--lift-hover); }
+      html[data-view="card"] .oi-row .oi-text { font-size: .9375rem; line-height: 1.7; margin-top: .625rem; }
+      html[data-view="card"] .oi-row .oi-text.en-snippet { margin-top: .75rem; font-size: .875rem; }
+      html[data-view="card"] .cards { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem; }
+      html[data-view="card"] .cards .w2 { grid-column: span 2; } html[data-view="card"] .cards .w3 { grid-column: span 3; } html[data-view="card"] .cards .w6 { grid-column: span 6; }
+      @media (max-width: 1023px) { html[data-view="card"] .cards .w2, html[data-view="card"] .cards .w3 { grid-column: span 3; } }
+      @media (max-width: 719px) { html[data-view="card"] .cards > .card { grid-column: 1 / -1; } }
+      html[data-view="card"] .card .card-btn { padding-top: 0; }
+      html[data-view="card"] .card .card-btn h2 { font-size: 1.3125rem; line-height: 1.45; }
+      html[data-view="card"] .card.w3 .card-btn h2, html[data-view="card"] .card.w6 .card-btn h2 { font-size: 1.5rem; }
+      html[data-view="card"] .card .card-btn p { font-size: .9375rem; line-height: 1.7; }
+      html[data-view="card"] .card .card-btn p.kicker { font-size: .8125rem; color: var(--accent); margin: 0; letter-spacing: .06em; }
+      html[data-view="card"] .card .card-btn .lede { color: var(--text); }
+      html[data-view="card"] .day-head { margin-bottom: 1rem; }
+      html[data-view="card"] .article-body { padding-top: .5rem; }
+      html[data-view="card"] .article-head { padding: clamp(1.5rem, 4vw, 2.75rem); margin-top: 1rem; }
+      html[data-view="card"] .article-head .article-date { border-bottom: 0; padding-bottom: 0; }
+      html[data-view="card"] .md { display: flex; flex-direction: column; gap: 1rem; margin-top: 1rem; }
+      html[data-view="card"] .sec-card { display: block; padding: clamp(1.25rem, 3.5vw, 2.25rem); scroll-margin-top: 1rem; }
+      html[data-view="card"] .md .sec-card > :first-child { margin-top: 0; }
+      html[data-view="card"] .md li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+      html[data-view="card"] h1 .title-date { white-space: nowrap; }
+      @media (min-width: 1200px) { html[data-view="card"] .oi-row:last-child:nth-child(4n+3) { grid-column: span 2; } }
+      html[data-view="card"] .sec-card h2 { border-top: 0; padding-top: 0; }
+      html[data-view="card"] blockquote.gold { border-left: 0; border-radius: 12px; background: var(--bg); padding: 1.5rem; }
+      html[data-view="card"] .md ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); gap: .75rem; margin-top: 1.25rem; }
+      html[data-view="card"] .md li, html[data-view="card"] .md li:first-child { display: block; margin: 0; padding: 1rem 1.125rem; border: 1px solid var(--border); border-radius: 12px; font-size: 1rem; line-height: 1.75; }
+      html[data-view="card"] .md li .tag { display: block; margin-bottom: .25rem; font-family: var(--sans); font-size: .875rem; font-weight: 700; color: var(--accent); }
+      html[data-view="card"] .md li .en-in { display: block; margin-top: .75rem; padding-top: .75rem; border-top: 1px dashed var(--border); color: var(--soft); }
+      html[data-view="card"] .article-foot { margin-top: 1rem; border-top: 0; padding-top: .5rem; }
+      @media (max-width: 639px) { html[data-view="card"] main.front, html[data-view="card"] main.article { padding-left: 1rem; padding-right: 1rem; } html[data-view="card"] .card { padding: 1.25rem; } }
+      @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     </style>
   </head>
   <body>
@@ -181,6 +242,9 @@
       var openId = null;
       var lang = "zh";
       try { var savedLang = window.localStorage.getItem("feed-lang"); if (savedLang === "en" || savedLang === "bi" || savedLang === "zh") lang = savedLang; } catch (e) {}
+      var view = "paper";
+      try { var savedView = window.localStorage.getItem("feed-view"); if (savedView === "card" || savedView === "paper") view = savedView; } catch (e) {}
+      function isCard() { return view === "card"; }
       var CAT_EN = { "全部": "All", "全球热点": "Global", "科技与AI": "Tech & AI", "地缘政治": "Geopolitics", "经济与市场": "Economy & Markets", "人文与文化": "Culture", "科学": "Science" };
       var SRC_EN = { "纽约时报": "The New York Times", "彭博": "Bloomberg", "经济学人": "The Economist", "纽约客": "The New Yorker", "华尔街日报": "The Wall Street Journal", "原文": "Original" };
       function isEn() { return lang === "en"; }
@@ -191,6 +255,15 @@
         if (l === "en" && EN[u.id]) return EN[u.id];
         return u;
       }
+      function viewSwitch() {
+        var opts = isEn() ? [["paper", "Paper"], ["card", "Cards"]]
+          : isBi() ? [["paper", "报纸版 Paper"], ["card", "卡片版 Cards"]]
+          : [["paper", "报纸版"], ["card", "卡片版"]];
+        return '<div class="lang-switch view-switch" role="group" aria-label="' + (isEn() ? "Layout" : "版式") + '">' + opts.map(function (o) {
+          return '<button type="button" data-viewmode="' + o[0] + '" aria-pressed="' + (view === o[0]) + '">' + o[1] + "</button>";
+        }).join("") + "</div>";
+      }
+      function switches() { return '<div class="switches">' + viewSwitch() + langSwitch() + "</div>"; }
       function langSwitch() {
         var opts = [["zh", "中文"], ["en", "EN"], ["bi", "中英双语"]];
         return '<div class="lang-switch" role="group" aria-label="Language / 语言">' + opts.map(function (o) {
@@ -263,18 +336,18 @@
         var html = "";
         if (isEn()) {
           var pe = bodyPreview(u, n, "en");
-          if (pe) html += "<p>" + esc(pe) + "</p>";
+          if (pe) html += "<p" + (isCard() ? ' class="clamp3"' : "") + ">" + esc(pe) + "</p>";
           return html;
         }
         var p = bodyPreview(u, n, "zh");
-        if (p) html += "<p>" + esc(p) + "</p>";
+        if (p) html += "<p" + (isCard() ? ' class="clamp3"' : "") + ">" + esc(p) + "</p>";
         if (isBi()) {
           var pb = bodyPreview(u, n, "en");
-          if (pb) html += '<p class="preview-en">' + esc(pb) + "</p>";
+          if (pb) html += '<p class="preview-en' + (isCard() ? " clamp3" : "") + '">' + esc(pb) + "</p>";
           return html;
         }
         var en = englishSnippet(u);
-        if (en) html += '<p class="en-snippet">“' + esc(en) + '”</p>';
+        if (en) html += '<p class="en-snippet' + (isCard() ? " clamp2" : "") + '">“' + esc(en) + '”</p>';
         return html;
       }
       function outletsIndex(u) {
@@ -302,20 +375,24 @@
           var nameHtml, textHtml = "";
           if (isEn()) {
             nameHtml = esc(er.name);
-            textHtml = '<span class="oi-text">' + esc(trunc(er.report, "en")) + "</span>";
+            textHtml = '<span class="oi-text' + (isCard() ? " clamp4" : "") + '">' + esc(trunc(er.report, "en")) + "</span>";
           } else if (isBi()) {
             nameHtml = esc(r.name) + '<span class="oi-name-en">' + esc(er.name) + "</span>";
-            textHtml = '<span class="oi-text">' + esc(trunc(r.report, "zh")) + '</span><span class="oi-text preview-en">' + esc(trunc(er.report, "en")) + "</span>";
+            textHtml = '<span class="oi-text' + (isCard() ? " clamp4" : "") + '">' + esc(trunc(r.report, "zh")) + '</span><span class="oi-text preview-en' + (isCard() ? " clamp4" : "") + '">' + esc(trunc(er.report, "en")) + "</span>";
           } else {
             nameHtml = esc(r.name);
-            textHtml = '<span class="oi-text">' + esc(trunc(r.report, "zh")) + "</span>" +
-              (r.en ? '<span class="oi-text en-snippet">“' + esc(r.en) + '”</span>' : "");
+            textHtml = '<span class="oi-text' + (isCard() ? " clamp4" : "") + '">' + esc(trunc(r.report, "zh")) + "</span>" +
+              (r.en ? '<span class="oi-text en-snippet' + (isCard() ? " clamp3" : "") + '">“' + esc(r.en) + '”</span>' : "");
           }
           var label = isEn() ? "Read in full: " + er.name : "阅读全文：" + r.name;
-          return '<button type="button" class="oi-row" data-open="' + u.id + '" aria-label="' + esc(label) + '">' +
+          return '<button type="button" class="oi-row" data-open="' + u.id + '" data-sec="' + i + '" aria-label="' + esc(label) + '">' +
             '<span class="oi-name">' + (r.num ? '<span class="oi-num">' + esc(r.num) + "</span>" : "") + nameHtml + "</span>" +
             textHtml + "</button>";
         }).join("");
+        if (isCard()) {
+          var chead = isEn() ? "Outlet by outlet" : isBi() ? "本期逐家 Outlet by outlet" : "本期逐家";
+          return '<div class="outlets-index"><h2 class="grid-head">' + chead + '</h2><div class="oi-grid">' + rows + "</div></div>";
+        }
         var head = isEn() ? "OUTLET BY OUTLET · TAP TO READ IN FULL" : isBi() ? "本 期 逐 家 · OUTLET BY OUTLET · 点 开 读 全 文" : "本 期 逐 家 · 点 开 读 全 文";
         return '<div class="outlets-index"><p class="oi-head">' + head + '</p><div class="oi-grid">' + rows + "</div></div>";
       }
@@ -435,6 +512,19 @@
         return OUTLETS.filter(function (o) { return o.aliases.some(function (a) { return text.indexOf(a) >= 0; }); })
           .map(function (o) { return o.key; });
       }
+      function cardSections(out) {
+        var n = 0;
+        return '<div class="md">' + out.split(/(?=<h2>)/).filter(function (x) { return x.trim(); }).map(function (x) {
+          return '<section class="card sec-card"' + (x.indexOf("<h2>") === 0 ? ' id="sec-' + (n++) + '"' : "") + ">" + x + "</section>";
+        }).join("") + "</div>";
+      }
+      function stanceItem(item, enItem) {
+        function one(t) {
+          var m = /^([^：:]{1,34})[：:]\s*(.+)$/.exec(t);
+          return m && t.indexOf("](") < 0 ? '<span class="tag">' + esc(m[1]) + "</span>" + renderInline(m[2]) : renderInline(t);
+        }
+        return "<li>" + one(item) + (enItem ? '<div class="en-in" lang="en">' + one(enItem) + "</div>" : "") + "</li>";
+      }
       function markdownBody(body, quotes, sources, l) {
         var out = "";
         var sectionLinks = [], sectionName = "", sectionOutlets = [], sectionHasGold = false;
@@ -482,7 +572,7 @@
             out += bodyParagraph(block.text, l);
           } else if (block.kind === "list") {
             out += "<ul>" + block.items.map(function (item) {
-              return '<li><span class="dot" aria-hidden="true"></span><span>' + renderInline(item) + "</span></li>";
+              return isCard() ? stanceItem(item) : '<li><span class="dot" aria-hidden="true"></span><span>' + renderInline(item) + "</span></li>";
             }).join("") + "</ul>";
           } else if (block.kind === "quote") {
             sectionHasGold = true;
@@ -492,7 +582,7 @@
           }
         });
         flushSectionLinks();
-        return '<div class="md">' + out + "</div>";
+        return isCard() ? cardSections(out) : '<div class="md">' + out + "</div>";
       }
 
       function markdownBodyBi(u) {
@@ -541,6 +631,7 @@
           } else if (block.kind === "list") {
             out += "<ul>" + block.items.map(function (item, j) {
               var enItem = (eb.items || [])[j];
+              if (isCard()) return stanceItem(item, enItem);
               return '<li><span class="dot" aria-hidden="true"></span><span>' + renderInline(item) + "</span></li>" +
                 (enItem ? '<li class="en-li"><span class="dot" aria-hidden="true"></span><span>' + renderInline(enItem) + "</span></li>" : "");
             }).join("") + "</ul>";
@@ -551,19 +642,20 @@
           }
         });
         flushSectionLinks();
-        return '<div class="md">' + out + "</div>";
+        return isCard() ? cardSections(out) : '<div class="md">' + out + "</div>";
       }
 
       function renderArticle(u) {
         var html = '<main class="article">';
         html += '<div class="article-top"><button type="button" class="back" data-back aria-label="' +
-          (isEn() ? "Back to front page" : "返回头版") + '">← ' + (isEn() ? "Front page" : isBi() ? "返回头版 · Front page" : "返回头版") + "</button>" + langSwitch() + "</div>";
-        html += '<article class="article-body">' + kicker(u, true);
+          (isEn() ? "Back to front page" : "返回头版") + '">← ' + (isEn() ? "Front page" : isBi() ? "返回头版 · Front page" : "返回头版") + "</button>" + switches() + "</div>";
+        html += '<article class="article-body">' + (isCard() ? '<header class="card article-head">' : "") + kicker(u, true);
         html += "<h1>" + titleBlock(u) + "</h1>";
         html += '<p class="article-date">' + esc(fmtDate(u.date)) + "</p>";
         if (u.excerpt && u.body.indexOf(u.excerpt.slice(0, 40)) < 0) {
           html += excerptBlock(u, "article-excerpt");
         }
+        if (isCard()) html += "</header>";
         if (isBi()) html += markdownBodyBi(u);
         else if (u.body) html += markdownBody(content(u, lang).body, u.quotes, u.sources, lang);
         if (u.quotes.length > 0 && u.body.indexOf("金句") < 0) {
@@ -586,6 +678,16 @@
         return html;
       }
 
+      function cardGrid(units) {
+        var n = units.length, wide = n === 1 ? 0 : n % 3 === 0 ? 0 : n % 3 === 2 ? 2 : 4;
+        return '<div class="cards">' + units.map(function (u, i) {
+          var w = n === 1 ? "w6" : i < wide ? "w3" : "w2";
+          return '<article class="card go ' + w + '"><button type="button" class="card-btn open" data-open="' + u.id + '" aria-label="' +
+            esc((isEn() ? "Read: " : "阅读：") + content(u, lang).title) + '">' + kicker(u) + "<h2>" + titleBlock(u) + "</h2>" +
+            excerptBlock(u, "lede") + (w === "w2" ? "" : previewHtml(u, 170)) + "</button>" + sourceLinks(u) + "</article>";
+        }).join("") + "</div>";
+      }
+
       function renderFront() {
         var filtered = category === "全部" ? UNITS : UNITS.filter(function (u) { return u.category === category; });
         var groups = [];
@@ -598,7 +700,7 @@
         var brand = isEn() ? "The Daily Focus" : isBi() ? "每日聚焦 · The Daily Focus" : "每日聚焦";
         html += '<div class="masthead"><p class="brand">' + brand + '</p><div class="masthead-right">' +
           '<p class="outlets">NYT · The Atlantic · Bloomberg<br><span class="sep"> · </span>The Economist · The New Yorker · WSJ</p>' +
-          langSwitch() + "</div></div>";
+          switches() + "</div></div>";
         html += '<div class="chips" role="group" aria-label="' + (isEn() ? "Filter by category" : "按类别筛选") + '">' + CATEGORIES.map(function (c) {
           return '<button type="button" class="chip" data-cat="' + esc(c) + '" aria-pressed="' + (category === c) + '">' + esc(catName(c)) + "</button>";
         }).join("") + "</div>";
@@ -608,12 +710,15 @@
         }
         var first = groups[0], hero = first.units[0], heroRest = first.units.slice(1);
         html += '<section class="hero" aria-label="' + (isEn() ? "Top story" : "头条") + '"><p class="hero-date">' + esc(fmtDate(first.date)) + "</p>";
-        html += '<button type="button" class="hero-btn" data-open="' + hero.id + '" aria-label="' + esc((isEn() ? "Read the top story: " : "阅读头条：") + content(hero, lang).title) + '">' +
+        if (isCard()) html += '<article class="card go lead">';
+        html += '<button type="button" class="hero-btn' + (isCard() ? " open" : "") + '" data-open="' + hero.id + '" aria-label="' + esc((isEn() ? "Read the top story: " : "阅读头条：") + content(hero, lang).title) + '">' +
           kicker(hero, true) + "<h1>" + titleBlock(hero) + "</h1>" +
           excerptBlock(hero, "hero-excerpt") + "</button>";
-        html += '<div class="hero-src">' + sourceLinks(hero) + "</div>";
+        html += isCard() ? sourceLinks(hero) + "</article>" : '<div class="hero-src">' + sourceLinks(hero) + "</div>";
         html += outletsIndex(hero);
-        if (heroRest.length) {
+        if (heroRest.length && isCard()) {
+          html += '<h2 class="grid-head">' + (isEn() ? "More today" : isBi() ? "今天的单篇 More today" : "今天的单篇") + "</h2>" + cardGrid(heroRest);
+        } else if (heroRest.length) {
           html += '<div class="hero-rest">' + heroRest.map(function (u, i) {
             return "<article><p class=\"num\">" + String(i + 2).padStart(2, "0") + "</p>" +
               '<button type="button" class="card-btn" data-open="' + u.id + '" aria-label="' + esc((isEn() ? "Read: " : "阅读：") + content(u, lang).title) + '">' +
@@ -626,6 +731,7 @@
         groups.slice(1).forEach(function (g) {
           html += '<section class="day" aria-label="' + esc(fmtDate(g.date)) + '"><div class="day-head"><h2>' +
             esc(fmtDate(g.date)) + '</h2><div class="rule"></div><p class="count">' + g.units.length + (isEn() ? (g.units.length === 1 ? " article" : " articles") : " 篇") + "</p></div>";
+          if (isCard()) { html += cardGrid(g.units) + "</section>"; return; }
           html += '<div class="day-list">' + g.units.map(function (u) {
             return '<article><div class="kcol">' + kicker(u) + '</div><div>' +
               '<button type="button" class="row-btn" data-open="' + u.id + '" aria-label="' + esc((isEn() ? "Read: " : "阅读：") + content(u, lang).title) + '">' +
@@ -640,19 +746,28 @@
       function render(scrollTop) {
         var open = openId != null ? UNITS.filter(function (u) { return u.id === openId; })[0] : null;
         document.documentElement.lang = isEn() ? "en" : "zh-CN";
+        document.documentElement.setAttribute("data-view", view);
         document.title = isEn() ? "The Daily Focus · Feed News" : "每日聚焦 · Feed 新闻";
         document.getElementById("app").innerHTML = open ? renderArticle(open) : renderFront();
         if (scrollTop) window.scrollTo(0, 0);
       }
       document.getElementById("app").addEventListener("click", function (e) {
-        var t = e.target.closest("[data-open],[data-cat],[data-back],[data-lang]");
+        var t = e.target.closest("[data-open],[data-cat],[data-back],[data-lang],[data-viewmode]");
         if (!t) return;
         if (t.hasAttribute("data-lang")) {
           lang = t.getAttribute("data-lang");
           try { window.localStorage.setItem("feed-lang", lang); } catch (err) {}
           render(false);
         }
-        else if (t.hasAttribute("data-open")) { openId = Number(t.getAttribute("data-open")); render(true); }
+        else if (t.hasAttribute("data-viewmode")) {
+          view = t.getAttribute("data-viewmode") === "card" ? "card" : "paper";
+          try { window.localStorage.setItem("feed-view", view); } catch (err) {}
+          render(false);
+        }
+        else if (t.hasAttribute("data-open")) { openId = Number(t.getAttribute("data-open")); render(true);
+          var sec = t.hasAttribute("data-sec") && document.getElementById("sec-" + t.getAttribute("data-sec"));
+          if (sec) sec.scrollIntoView();
+        }
         else if (t.hasAttribute("data-cat")) { category = t.getAttribute("data-cat"); render(false); }
         else if (t.hasAttribute("data-back")) { openId = null; render(true); }
       });
