@@ -119,13 +119,13 @@
       .en-snippet .enlabel { margin-right: .5rem; font-family: var(--sans); font-size: .6875rem; font-weight: 700; letter-spacing: .18em; color: var(--accent); }
       .outlets-index { margin-top: 1.75rem; border-top: 1px solid var(--border); }
       .outlets-index .oi-head { margin: 1rem 0 0; font-size: .75rem; font-weight: 700; letter-spacing: .3em; color: var(--accent); }
-      .oi-row { display: block; width: 100%; text-align: left; padding: 1rem 0; border-bottom: 1px solid var(--border); }
+      .oi-row { display: flex; flex-direction: column; justify-content: flex-start; width: 100%; height: 100%; text-align: left; padding: 1rem 0; border-bottom: 1px solid var(--border); }
       .oi-row:last-child { border-bottom: 0; }
       .oi-row .oi-name { font-family: var(--serif); font-size: 1.0625rem; font-weight: 900; }
       .oi-row .oi-name .oi-num { color: var(--accent); margin-right: .5rem; }
       .oi-row .oi-text { display: block; margin-top: .375rem; line-height: 1.75; color: var(--dim); }
       .oi-row:hover .oi-name { color: var(--accent); }
-      @media (min-width: 640px) { .outlets-index .oi-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; } }
+      @media (min-width: 640px) { .outlets-index .oi-grid { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; align-items: stretch; column-gap: 2.5rem; } }
     </style>
   </head>
   <body>
