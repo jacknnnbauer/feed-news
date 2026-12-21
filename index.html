@@ -126,6 +126,15 @@
       .oi-row .oi-text { display: block; margin-top: .375rem; line-height: 1.75; color: var(--dim); }
       .oi-row:hover .oi-name { color: var(--accent); }
       @media (min-width: 640px) { .outlets-index .oi-grid { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: row; align-items: stretch; column-gap: 2.5rem; } }
+      /* Mobile only (<640px): masthead stacks, hero/article titles break before the date */
+      @media (max-width: 639px) {
+        .masthead { flex-direction: column; align-items: flex-start; gap: .375rem; padding-top: 1.25rem; }
+        .masthead .brand { white-space: nowrap; font-size: 1.25rem; letter-spacing: .14em; }
+        .masthead .outlets { text-align: left; font-size: .6875rem; letter-spacing: .08em; line-height: 1.8; }
+        .hero-btn h1, .article h1 { font-size: 2rem; line-height: 1.3; }
+        h1 .title-sep { display: none; }
+        h1 .title-date { display: block; }
+      }
     </style>
   </head>
   <body>
@@ -154,6 +163,11 @@
 
       function esc(s) {
         return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+      function titleHtml(title) {
+        var i = String(title).indexOf("｜");
+        if (i < 0) return esc(title);
+        return esc(title.slice(0, i)) + '<span class="title-sep">｜</span><span class="title-date">' + esc(title.slice(i + 1)) + "</span>";
       }
       function fmtDate(date) {
         var d = new Date(date + "T00:00:00");
@@ -376,7 +390,7 @@
         var html = '<main class="article">';
         html += '<button type="button" class="back" data-back aria-label="返回头版">← 返回头版</button>';
         html += '<article class="article-body">' + kicker(u, true);
-        html += "<h1>" + esc(u.title) + "</h1>";
+        html += "<h1>" + titleHtml(u.title) + "</h1>";
         html += '<p class="article-date">' + esc(fmtDate(u.date)) + "</p>";
         if (u.excerpt && u.body.indexOf(u.excerpt.slice(0, 40)) < 0) {
           html += '<p class="article-excerpt">' + esc(u.excerpt) + "</p>";
@@ -423,7 +437,7 @@
         var first = groups[0], hero = first.units[0], heroRest = first.units.slice(1);
         html += '<section class="hero" aria-label="头条"><p class="hero-date">' + esc(fmtDate(first.date)) + "</p>";
         html += '<button type="button" class="hero-btn" data-open="' + hero.id + '" aria-label="阅读头条：' + esc(hero.title) + '">' +
-          kicker(hero, true) + "<h1>" + esc(hero.title) + "</h1>" +
+          kicker(hero, true) + "<h1>" + titleHtml(hero.title) + "</h1>" +
           (hero.excerpt ? '<p class="hero-excerpt">' + esc(hero.excerpt) + "</p>" : "") + "</button>";
         html += '<div class="hero-src">' + sourceLinks(hero) + "</div>";
         html += outletsIndex(hero);
