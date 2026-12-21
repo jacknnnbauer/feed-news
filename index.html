@@ -94,8 +94,7 @@
       .md code { border-radius: .25rem; background: var(--surface); padding: 0 .25rem; font-size: .9em; }
       .md hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--border); }
       blockquote.gold { margin: 1.5rem 0; border-left: 3px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; background: var(--surface); padding: 1.25rem; }
-      blockquote.gold .glabel { margin: 0; font-size: .75rem; font-weight: 700; letter-spacing: .3em; color: var(--accent); }
-      blockquote.gold .gen { margin: .75rem 0 0; font-family: var(--serif); font-size: 1.0625rem; line-height: 1.85; }
+      blockquote.gold .gen { margin: 0; font-family: var(--serif); font-size: 1.0625rem; line-height: 1.85; }
       blockquote.gold .gzh { margin: 1rem 0 0; border-top: 1px dashed var(--border); padding-top: .75rem; font-family: var(--serif); line-height: 1.85; color: var(--dim); }
       blockquote.gold .gzh .zhlabel { margin-right: .5rem; font-size: .75rem; font-weight: 700; letter-spacing: .1em; }
       .view-label { margin: 1.75rem 0 0; font-size: .75rem; font-weight: 700; letter-spacing: .3em; color: var(--accent); }
@@ -116,7 +115,6 @@
       .vp .vtext { margin: .375rem 0 0; line-height: 1.625; color: var(--dim); }
       .article-foot { margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 1.25rem; }
       .en-snippet { margin: .625rem 0 0; font-family: var(--serif); font-size: .9375rem; line-height: 1.7; color: var(--dim); }
-      .en-snippet .enlabel { margin-right: .5rem; font-family: var(--sans); font-size: .6875rem; font-weight: 700; letter-spacing: .18em; color: var(--accent); }
       .outlets-index { margin-top: 1.75rem; border-top: 1px solid var(--border); }
       .outlets-index .oi-head { margin: 1rem 0 0; font-size: .75rem; font-weight: 700; letter-spacing: .3em; color: var(--accent); }
       .oi-row { display: flex; flex-direction: column; justify-content: flex-start; width: 100%; height: 100%; text-align: left; padding: 1rem 0; border-bottom: 1px solid var(--border); }
@@ -276,7 +274,7 @@
           return html;
         }
         var en = englishSnippet(u);
-        if (en) html += '<p class="en-snippet"><span class="enlabel">ENGLISH</span>“' + esc(en) + '”</p>';
+        if (en) html += '<p class="en-snippet">“' + esc(en) + '”</p>';
         return html;
       }
       function outletsIndex(u) {
@@ -311,7 +309,7 @@
           } else {
             nameHtml = esc(r.name);
             textHtml = '<span class="oi-text">' + esc(trunc(r.report, "zh")) + "</span>" +
-              (r.en ? '<span class="oi-text en-snippet"><span class="enlabel">ENGLISH</span>“' + esc(r.en) + '”</span>' : "");
+              (r.en ? '<span class="oi-text en-snippet">“' + esc(r.en) + '”</span>' : "");
           }
           var label = isEn() ? "Read in full: " + er.name : "阅读全文：" + r.name;
           return '<button type="button" class="oi-row" data-open="' + u.id + '" aria-label="' + esc(label) + '">' +
@@ -348,22 +346,20 @@
       function goldQuote(text, l) {
         if (l === "en") {
           var t = text.replace(/^Quote\s*/, "").trim();
-          var label = "ORIGINAL ENGLISH", enText = t;
+          var enText = t;
           var sep = t.indexOf("): \u201c");
           if (t.charAt(0) === "(" && sep > 0) {
-            label = "ORIGINAL ENGLISH \u00b7 " + t.slice(1, sep).replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
             enText = t.slice(sep + 3).trim();
           }
-          return '<blockquote class="gold"><p class="glabel">' + esc(label) + '</p><p class="gen">' + renderInline(enText) + "</p></blockquote>";
+          return '<blockquote class="gold"><p class="gen">' + renderInline(enText) + "</p></blockquote>";
         }
         var cleaned = text.replace(/^金句\s*/, "").trim();
         var splitAt = cleaned.indexOf("参考译文");
         var enPart = (splitAt >= 0 ? cleaned.slice(0, splitAt) : cleaned).trim().replace(/[（(]\s*$/, "").trim();
         var zhPart = splitAt >= 0 ? cleaned.slice(splitAt).replace(/^参考译文\s*[：:]?\s*/, "").trim().replace(/[）)]\s*[。]?\s*$/, "").trim() : "";
-        var label = "英 文 原 文";
         var lm = /^[（(]([^）)]{2,80})[）)]\s*[：:]?\s*/.exec(enPart);
-        if (lm) { label = "英文原文 · " + lm[1].replace(/\[[^\]]+\]\([^)]+\)/g, function (s) { return s.slice(1, s.indexOf("]")); }); enPart = enPart.slice(lm[0].length).trim(); }
-        var html = '<blockquote class="gold"><p class="glabel">' + esc(label) + '</p><p class="gen">' + renderInline(enPart) + "</p>";
+        if (lm) { enPart = enPart.slice(lm[0].length).trim(); }
+        var html = '<blockquote class="gold"><p class="gen">' + renderInline(enPart) + "</p>";
         if (zhPart) html += '<p class="gzh"><span class="zhlabel">参考译文</span>' + renderInline(zhPart) + "</p>";
         return html + "</blockquote>";
       }
@@ -447,7 +443,7 @@
             quotes.filter(function (q) {
               return q.en && outletsIn(q.source).some(function (k) { return sectionOutlets.indexOf(k) >= 0; });
             }).forEach(function (q) {
-              out += '<blockquote class="gold"><p class="glabel">' + (l === "en" ? "ORIGINAL ENGLISH" : "英文原文") + (q.source ? " · " + esc(q.source) : "") + '</p><p class="gen">“' + esc(q.en) + '”</p>';
+              out += '<blockquote class="gold"><p class="gen">“' + esc(q.en) + '”</p>';
               if (q.zh && l !== "en") out += '<p class="gzh"><span class="zhlabel">参考译文</span>' + esc(q.zh) + "</p>";
               out += "</blockquote>";
             });
