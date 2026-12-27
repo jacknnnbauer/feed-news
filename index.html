@@ -794,6 +794,7 @@
           else if(/体育场|踩踏|喀麦隆/.test(t)) img="https://cdn.yjc.ir/files/fa/news/1404/10/10/21100980_638.jpg";
           else if(/贸易|关税|中国/.test(t)) img="https://cdn-trans.info/uploads/2021/03/ee91d85567de9ab33a997368f87d.jpg";
           else if(/伊朗|核/.test(t)) img="https://iranetravel.com/wp-content/uploads/2016/05/Tehran-1.jpg";
+          else img="https://westernliving.ca/wp-content/uploads/Beirut_FeatureImage.jpg";
           if(img) html += '<figure style="margin:16px 0"><img src="'+img+'" alt="" loading="lazy" style="width:100%;border-radius:12px;display:block"></figure>';
         })();
         var bodyHtml = isBi() ? markdownBodyBi(u) : (u.body ? markdownBody(content(u, lang).body, u.quotes, u.sources, lang) : "");
