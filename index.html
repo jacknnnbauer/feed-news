@@ -787,6 +787,15 @@
         }
         if (isCard()) html += "</header>";
         html += focusMap(u);
+        (function(){ var t=(u.title||"")+(u.body||""); var img=null;
+          if(/真主党|贝卡|黎巴嫩|以色列/.test(t)) img="https://westernliving.ca/wp-content/uploads/Beirut_FeatureImage.jpg";
+          else if(/芯片|人工智能|半导体/.test(t)) img="https://it-online.co.za/wp-content/uploads/2020/10/chip.jpg";
+          else if(/油轮|海湾|石油/.test(t)) img="https://petroleumnewsngr.com/wp-content/uploads/2025/06/bbc.webp";
+          else if(/体育场|踩踏|喀麦隆/.test(t)) img="https://cdn.yjc.ir/files/fa/news/1404/10/10/21100980_638.jpg";
+          else if(/贸易|关税|中国/.test(t)) img="https://cdn-trans.info/uploads/2021/03/ee91d85567de9ab33a997368f87d.jpg";
+          else if(/伊朗|核/.test(t)) img="https://iranetravel.com/wp-content/uploads/2016/05/Tehran-1.jpg";
+          if(img) html += '<figure style="margin:16px 0"><img src="'+img+'" alt="" loading="lazy" style="width:100%;border-radius:12px;display:block"></figure>';
+        })();
         var bodyHtml = isBi() ? markdownBodyBi(u) : (u.body ? markdownBody(content(u, lang).body, u.quotes, u.sources, lang) : "");
         if (u.body && u.body.indexOf("纽约时报") >= 0) {
           var vidHtml = '<div class="yt-facade" data-vid="QW6SJ0G_2yQ" style="aspect-ratio:16/9;margin:16px 0;position:relative;cursor:pointer;background:#000 url(https://i.ytimg.com/vi/QW6SJ0G_2yQ/hqdefault.jpg) center/cover" onclick="this.innerHTML=\'<iframe width=&quot;100%&quot; height=&quot;100%&quot; src=&quot;https://www.youtube-nocookie.com/embed/QW6SJ0G_2yQ?autoplay=1&rel=0&modestbranding=1&iv_load_policy=3&playsinline=1&quot; frameborder=&quot;0&quot; allow=&quot;autoplay;encrypted-media&quot; allowfullscreen></iframe>\'"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="width:68px;height:48px;border-radius:12px;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center"><span style="border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:4px"></span></span></span></div><div style="margin:16px 0;padding:14px 16px;border:1px solid var(--border);border-radius:12px"><div style="font-weight:700;margin-bottom:8px">纽约时报播客 · The Daily</div><div style="margin-bottom:10px">Play This Episode（12月27日，40分钟）</div><audio controls preload="none" style="width:100%" src="https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1f5aee9d-7dc2-407e-ba64-8b19726a2d51/audio/128/default.mp3?aid=rss_feed"></audio></div>';
