@@ -5,8 +5,127 @@
     <link>https://jacknnnbauer.github.io/feed-news/</link>
     <description>全球热点中文新闻：科技、人文、社论观点、经济与地缘政治，每日更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:47:56 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:45:11 +0300</lastBuildDate>
     <atom:link href="https://jacknnnbauer.github.io/feed-news/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>彭博：美联储纪要显示广泛支持继续加息，美股下跌</title>
+      <link>https://jacknnnbauer.github.io/feed-news/#unit-294</link>
+      <guid isPermaLink="false">feed-news-unit-294</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
+      <category>经济与市场</category>
+      <description><![CDATA[标普500跌0.8%、10年期收益率5.06%；几乎所有官员认为基准情景下还需加息。
+
+报道：彭博12月30日市场稿报道，周三美股下滑，科技股走弱，美联储货币政策会议纪要显示对未来加息的广泛支持。标普500跌0.8%，为12月15日以来最大收盘跌幅；纳斯达克100跌0.7%，道指跌1.0%；美元指数涨0.2%至约21个月高点，10年期美债收益率基本持平于5.06%，布伦特原油跌2.6%，比特币涨0.3%至48,245.78美元。纪要显示所有官员支持12月加息，几乎所有人认为基准情景下还需继续加息。Vital Knowledge 的 Adam Crisafulli 称纪要基调鹰派，最鹰派之处是美联储担忧企业改变行为、更频繁地涨价。稿件同时指出，投资者担忧紧缩政策、对华先进 AI 芯片限制与网络安全；Google 先进 AI 模型代码被盗是最新网络安全事件。企业消息：Snap 同意支付至多5亿美元解决儿童安全索赔，SK 海力士将花约70亿美元采购 ASML 设备，英伟达跌2.5%。来源：Bloomberg via SWI swissinfo.ch (https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes%3a-markets-wrap/92612489)。
+金句（Bloomberg via SWI swissinfo.ch）：Stocks slid on Wednesday, as technology shares weakened and minutes from the Federal Reserve's monetary policy meeting showed broad support for future interest rate increases. The S&P 500 was down 0.8% while the Nasdaq 100 dropped 0.7%. A gauge of the dollar rose, with the US currency on track for its best year since 2024. The benchmark 10-year Treasury yield was little changed at 5.06%. 参考译文：周三股市下滑，科技股走弱，美联储货币政策会议纪要显示对未来加息的广泛支持。标普500下跌0.8%，纳斯达克100下跌0.7%。美元指数上涨，美国货币有望迎来2024年以来最好的一年。基准10年期国债收益率基本持平于5.06%。
+观点与态度：推断：纪要的信号不是12月加了息，而是2027年的默认路径仍是向上——企业涨价行为成为美联储的新担忧，意味着通胀从成本故事变成行为故事。年末薄量交易放大跌幅，但方向与 AI 监管、芯片限制叠加，2027年的入场价明显更高。
+- 关注（数字）：标普500跌0.8%，10年期收益率5.06%。
+- 关注（原话）：纪要基调鹰派，企业更频繁涨价令人担忧。
+- 关注（企业）：Snap 至多5亿美元，SK 海力士约70亿美元设备。
+- 谨慎：年末薄量交易，单日跌幅需打折看。]]></description>
+    </item>
+    <item>
+      <title>纽约时报社论：加州应尽快制衡逐利的 AI 行业</title>
+      <link>https://jacknnnbauer.github.io/feed-news/#unit-293</link>
+      <guid isPermaLink="false">feed-news-unit-293</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
+      <category>社论与观点</category>
+      <description><![CDATA[社论委员会呼吁加州行动，为过于迷恋自由放任的 AI 行业提供必要制衡。
+
+报道：纽约时报社论委员会12月30日发表社论，该报官方账号12月31日转引其核心句：只要尽快行动，加州就能为一个逐利、过于迷恋自由放任的 AI 行业提供必要的制衡。此条与本周的 AI 线索并读更有分量：彭博称 AI 监管审查加严的前景压制交易，Google 代码被盗引发网络安全担忧，马斯克称 SpaceX 与 Anthropic 已解决模型访问分歧。社论把监管希望押在州一级，隐含判断是联邦层面短期内不会出手。此条仅以该报官方转引的原文金句为准，社论全文细节未逐字核对，不补写法案条款。来源：The New York Times Opinion (https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html)。
+金句（The New York Times Opinion）：“By acting soon, California can provide a necessary check on a profit-driven A.I. industry that is too enamored of its laissez-faire ways,” the editorial board writes. 参考译文：社论委员会写道：“只要尽快行动，加州就能为一个逐利、过于迷恋自由放任的 AI 行业提供必要的制衡。”
+观点与态度：推断：社论的关键词是 soon 与 check——不是禁止，而是尽快装上制衡。与经济学人“为动荡转型做准备”合读，年末的 AI 共识正在从发布速度转向治理速度。下一步看加州是否真有法案跟进，而不是只停留在社论呼吁。
+- 关注（论点）：州级制衡，而非联邦等待。
+- 关注（出处）：金句经纽约时报官方账号转引。
+- 谨慎：全文未逐字核对，不补写法案细节。]]></description>
+    </item>
+    <item>
+      <title>纽约时报 Opinion：总统可以无视历史与后果，我们不能</title>
+      <link>https://jacknnnbauer.github.io/feed-news/#unit-292</link>
+      <guid isPermaLink="false">feed-news-unit-292</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
+      <category>社论与观点</category>
+      <description><![CDATA[Ben Rhodes 客座文章：特朗普接管了把伊朗与古巴当永久敌人的美国式冲动。
+
+报道：纽约时报 Opinion 12月30日刊出 Ben Rhodes 客座文章，该报官方账号12月31日转引称：特朗普“has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies”。文章的核心警告是，总统似乎以为可以无视历史与后果，其余人却不能。这与本周该报的报道线互为表里：武器专家质疑古巴无人机威胁，古巴官员表示宁可战死，盟友在安理会拒绝背书。Rhodes 的论点把古巴打击放进更长的美国外交史：把对手定义为永久敌人，短期省去谈判，长期制造耐力战与信誉损耗。此条仅以该报官方转引的原文金句为准，文章全文细节未逐字核对，不补写。来源：The New York Times Opinion (https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html)。
+金句（The New York Times Opinion）：Donald Trump “has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies,” Ben Rhodes writes in a guest essay. “Yet while the president seems to think he can ignore history and consequences, the rest of us cannot.” 参考译文：Ben Rhodes 在客座文章中写道，唐纳德·特朗普“接管了一种非常美国式的冲动：把伊朗与古巴当作永久敌人”。“然而，总统似乎以为他可以无视历史与后果，我们其余人却不能。”
+观点与态度：推断：这篇 Opinion 的矛头不在单次打击的战术，而在永久敌人框架本身——它让每一次升级都显得必要，也让每一次谈判都显得软弱。与大西洋月报的外交无能论合读，两家问的是同一个问题：没有出口的压力，最后由谁付账。
+- 关注（论点）：永久敌人框架制造耐力战。
+- 关注（出处）：金句经纽约时报官方账号转引。
+- 谨慎：全文未逐字核对，仅以转引原文为准。]]></description>
+    </item>
+    <item>
+      <title>古巴官员称准备打到底：让步的不会是我们</title>
+      <link>https://jacknnnbauer.github.io/feed-news/#unit-291</link>
+      <guid isPermaLink="false">feed-news-unit-291</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
+      <category>地缘政治</category>
+      <description><![CDATA[纽约时报12月31日：副外长称目前没有谈判或结构化对话，Rubio 通话简短不实质。
+
+报道：纽约时报12月31日《Cuban Officials Say They Are Digging In for a Fight》报道，华盛顿押注武力能让哈瓦那屈服，古巴领导人却表示宁可战死。古巴驻墨西哥大使 Eugenio Martínez Enríquez 本周称：“我们一直很一致：如果必须付出最高代价，我们会付。一方必须让步，不会是我们。”文章称，在到处是“祖国或死亡”标语的国家，古巴官员试图把推翻其政府的努力变成耐力战而非速败，把白宫拖入第二场复杂战争；他们甚至以伊朗为灵感，称领导层有接替序列。周一 Díaz-Canel 在哈瓦那人群前高喊“这里没人投降，该死的”，当时美军战机刚投下32枚炸弹。官员称对对话开放，但期望政府谈判交权荒谬；副外长 Carlos Fernández de Cossío 周三称两国本周谈过，但“目前没有谈判或结构化对话”。Rubio 周一与 Raúl Rodríguez Castro 的通话简短且不实质。文章同时指出，古巴官员选择有限：一年压力加剧人道危机，军力远逊，无盟友来援；但拒绝屈服仍可能使……复杂化： 特朗普谈判“自由古巴”的目标。武器专家与该报分析质疑所展示武器对美国领土的威胁。来源：The New York Times via DNYUZ (https://dnyuz.com/2026/12/31/cuban-officials-say-they-are-digging-in-for-a-fight/)。
+金句（The New York Times via DNYUZ）：Washington is betting that military force can make Havana yield. Instead, Cuban leaders are signaling they would rather die fighting. “We've always been very consistent: If we have to pay the highest price, we'll pay it,” Cuba's ambassador to Mexico, Eugenio Martínez Enríquez, told me this week. “One of the two has to give in, and it won't be us.” 参考译文：华盛顿押注武力能让哈瓦那屈服。相反，古巴领导人表示他们宁可战死。古巴驻墨西哥大使 Eugenio Martínez Enríquez 本周对我说：“我们一直很一致：如果必须付出最高代价，我们会付。一方必须让步，不会是我们。”
+观点与态度：推断：强硬表态既是宣传也是谈判信号——先把交权排除在对话之外，再谈互相尊重。文章的张力在于两边都对：古巴没有好选项，但没有好选项不等于会让步；耐力本身就是弱者的筹码。下一步看 Rubio 通道是否从简短通话变成结构化对话。
+- 关注（原话）：一方必须让步，不会是我们。
+- 关注（事实）：副外长称目前没有谈判或结构化对话。
+- 关注（细节）：周一美军战机投下32枚炸弹。
+- 谨慎：官员表态经该报采访转述，实际谈判尚待确认。]]></description>
+    </item>
+    <item>
+      <title>大西洋月报：古巴政权更迭刚刚变得更难</title>
+      <link>https://jacknnnbauer.github.io/feed-news/#unit-290</link>
+      <guid isPermaLink="false">feed-news-unit-290</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
+      <category>社论与观点</category>
+      <description><![CDATA[决定过渡的是外交而非武力，而外交被处理得令人震惊地无能；打击可能壮大强硬派。
+
+报道：大西洋月报 Opinion《Regime Change in Cuba Just Got Harder》写道，一年多来特朗普谈起古巴仿佛该国会像被打落的鸟一样掉进他怀里；周一空袭哈瓦那海军仓库后，他再次暗示历史性胜利只是时间问题。但文章指出，决定过渡性质的是外交而非武力，政府欺凌政权毫无进展，也没给领导人下台的实质激励，打击反而可能让任何和解更难。古巴从未如此虚弱：电网与医疗系统崩溃，食品与水稀缺；美国在加强封锁后已成古巴主要食品与燃料供应者，古巴6月在压力下通过自由市场改革。但入侵极不受特朗普基本盘欢迎，可能引发难民潮，重建耗资数百亿乃至数千亿美元，只剩谈判过渡一条路——而政府今年初寻找古巴专家时发现专家几乎已被裁撤。文章称委内瑞拉模式前提根本错误：那是接管石油、其余原样保留，古巴没有可开采资源，奖品是共产政权的正式终结与民主自由市场政府的开端，难得多。中间人 Raúl Rodríguez Castro 只是祖父保镖、无正式职务，流亡土耳其的诱饵被土耳其官员否认。古巴经济学家 Ricardo Torres 警告，打击可能壮大强硬派、压制开放变革的温和派，甚至让领导人暂时放弃一切对话。来源：The Atlantic (https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/)。
+金句（The Atlantic）：But beyond the chest-beating rhetoric, it is diplomacy—not military force—that will determine the nature of any sort of transition in Cuba, and the Trump administration has approached that task with shocking incompetence. Its efforts to bully the Cuban regime have so far gone nowhere, and it has not offered any meaningful incentives for the country's leaders to step down. Monday's air strikes might have been cause for celebration among Cuban Americans in Miami, and that might have been part of the point. But the strikes are likely to make any sort of settlement with Cuba even more difficult, whether for Trump or his successors. 参考译文：但在捶胸式言辞 之外，决定古巴任何过渡性质的是外交而非武力，而特朗普政府处理这项任务的方式无能得令人震惊。它欺凌古巴政权的努力迄今毫无进展，也没有为该国领导人下台提供任何实质激励。周一的空袭也许是迈阿密古巴裔美国人庆祝的理由，那也许正是目的之一。但打击很可能让与古巴的任何和解都变得更难，无论对特朗普还是其继任者。
+观点与态度：大西洋月报的态度不是为政权辩护，而是把账算到外交能力上：没有激励、没有可信中间人、没有专家，打击只会提高对方让步的政治成本。文章同时承认古巴人民的苦难只会加剧，并引述欢迎打击的退休工程师，说明岛内对变革的渴望与对手段的质疑可以并存。推断：下一步看 Rubio 是否真有谈判渠道，而不是再一次空袭的规模。
+- 关注（论点）：外交决定过渡，欺凌与无激励让和解更难。
+- 关注（细节）：寻找古巴专家时发现专家几乎已被裁撤。
+- 关注（对照）：委内瑞拉是接管石油，古巴没有可开采资源。
+- 谨慎：这是 Opinion，专家与中间人细节经文章转述。]]></description>
+    </item>
+    <item>
+      <title>主流媒体每日聚焦｜2026年12月31日</title>
+      <link>https://jacknnnbauer.github.io/feed-news/#unit-289</link>
+      <guid isPermaLink="false">feed-news-unit-289</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
+      <category>全球热点</category>
+      <description><![CDATA[周四底色从炸了什么转向然后呢：古巴官员称宁可战死也不让步、目前没有结构化谈判；大西洋月报称政权更迭更难，纽约时报 Opinion 警告后果不能无视；美联储纪要显示几乎所有官员预期2027年继续加息。含六家及 Anthropic 与 OpenAI 小节。
+
+周四六家共同底色从“炸了什么”转向“然后呢”：古巴官员公开表示宁可战死也不让步、称目前没有结构化谈判；大西洋月报称政权更迭因此更难，外交而非武力决定过渡；纽约时报 Opinion 客座文章警告总统可以假装无视历史与后果、其余人不能。市场一侧，美联储12月纪要显示几乎所有官员预期2027年继续加息，标普500跌0.8%、10年期美债收益率5.06%。以下均为各家单一来源的报道或观点汇总，未经其他来源交叉确认的事实均尚待确认；标为“推断”的是对整体态度的归纳，不是媒体明示立场。今日联网搜索两路限流，经济学人、纽约客与华尔街日报未取得可逐字核对的新稿，按周刊当期与昨日已核对口径标注，不补写未核实者。
+## 1. 纽约时报 The New York Times
+报道：12月31日主推《Cuban Officials Say They Are Digging In for a Fight》：古巴驻墨西哥大使 Eugenio Martínez Enríquez 称“要么一方让步，不会是我们”，副外长 Carlos Fernández de Cossío 周三称目前没有谈判或结构化对话；Rubio 周一与 Raúl Rodríguez Castro 的通话简短且不实质。Opinion 一侧，Ben Rhodes 客座文章称特朗普接管了把伊朗与古巴当永久敌人的美国式冲动；社论委员会另呼吁加州尽快行动，制衡逐利的 AI 行业。（单一来源，尚待确认）
+金句：“Yet while the president seems to think he can ignore history and consequences, the rest of us cannot”（Ben Rhodes，Opinion）参考译文：然而，总统似乎以为他可以无视历史与后果，我们其余人却不能。另一金句：“By acting soon, California can provide a necessary check on a profit-driven A.I. industry that is too enamored of its laissez-faire ways”（社论委员会）参考译文：只要尽快行动，加州就能为一个逐利、过于迷恋自由放任的 AI 行业提供必要的制衡。
+观点与态度：报道口径把哈瓦那的强硬读作耐力战而非虚张声势；Opinion 反对把古巴当永久敌人，并把 AI 监管的希望押在州一级。推断：该报问的是后果由谁承担，而不是打击是否精准。
+## 2. 大西洋月报 The Atlantic
+报道：Opinion《Regime Change in Cuba Just Got Harder》称，决定古巴过渡性质的是外交而非武力，而特朗普政府处理外交的方式令人震惊地无能：欺凌政权毫无进展，也没给领导人下台的实质激励。文章指出，美国已成古巴主要食品与燃料供应者，古巴全国人民政权代表大会6月在美国压力下通过自由市场改革；但入侵会极不受特朗普基本盘欢迎、可能引发难民潮，重建耗资数百亿乃至数千亿美元。委内瑞拉模式难以复制：古巴没有可开采的石油，领导层属于以不信任美国为根基的封闭系统。（单一来源，尚待确认）
+金句：“But beyond the chest-beating rhetoric, it is diplomacy—not military force—that will determine the nature of any sort of transition in Cuba, and the Trump administration has approached that task with shocking incompetence. Its efforts to bully the Cuban regime have so far gone nowhere, and it has not offered any meaningful incentives for the country's leaders to step down.”参考译文：但在捶胸式言辞 之外，决定古巴任何过渡性质的是外交而非武力，而特朗普政府处理这项任务的方式无能得令人震惊。它欺凌古巴政权的努力迄今毫无进展，也没有为该国领导人下台提供任何实质激励。
+观点与态度：谈判过渡是最佳选项，但专家已被裁撤、中间人选错、流亡土耳其的诱饵可能只是离间计；打击可能壮大强硬派、压制温和派。推断：该刊把古巴读作外交能力的考试，而不是火力展示。
+## 3. 彭博 Bloomberg
+报道：12月30日美股下跌，科技股走弱，美联储12月会议纪要显示所有官员支持当月加息、几乎所有人认为基准情景下还需继续加息。标普500跌0.8%、纳斯达克100跌0.7%、道指跌1.0%，10年期美债收益率基本持平于5.06%，布伦特原油跌2.6%。英伟达跌2.5%。企业消息包括 Snap 同意支付至多5亿美元解决儿童安全索赔，SK 海力士将花约70亿美元采购 ASML 深紫外光刻设备。（单一来源，尚待确认）
+金句：“Stocks slid on Wednesday, as technology shares weakened and minutes from the Federal Reserve's monetary policy meeting showed broad support for future interest rate increases. The S&P 500 was down 0.8% while the Nasdaq 100 dropped 0.7%.”参考译文：周三股市下滑，科技股走弱，美联储货币政策会议纪要显示对未来加息的广泛支持。标普500下跌0.8%，纳斯达克100下跌0.7%。
+观点与态度：以市场语言呈现谨慎：紧缩政策、对华先进 AI 芯片限制与网络安全三重担忧压制年末交易，投资者要求 AI 基础设施支出的回报证据。推断：无明确社论立场，2027年的入场价是更高的利率与更严的审查。
+## 4. 经济学人 The Economist
+周刊，材料所指为12月19日假期双刊，以下是当期重点，不应当作12月31日新刊；今日未取得可逐字核对的新稿。
+报道：封面追问 AI 夺走工作后人如何度日，以卡塔尔与旧金山为样本，并刊出2026年回顾；评匈牙利为年度国家；认为海地打击帮派出现罕见机会；另有圣诞特辑。（单一来源，尚待确认）
+金句：“Governments should prepare for a turbulent transition”（社论《Are we ready for a world without work?》）参考译文：各国政府应为动荡的转型做好准备。
+观点与态度：长期审慎乐观、短期担忧转型快速且不均。推断：与纽约时报加州 AI 社论互为注脚——一个谈州级制衡，一个谈政府为无工作转型做准备。
+## 5. 纽约客 The New Yorker
+周刊，12月28日为漫画与谜题特辑；今日未取得可逐字核对的新稿，以下沿用昨日已核对口径。
+报道：网站主推《The Lawlessness of Trump's Attack on Cuba》，另有前特朗普辩护者访谈与哈瓦那现场报道；当期封面为外星人填写巨型填字格。（单一来源，尚待确认）
+金句：“a new Manifest Destiny that seems destined to fail”（《The Lawlessness of Trump's Attack on Cuba》副题）参考译文：一套看来注定失败的新天命论。
+观点与态度：明确反对打击、称其违法。推断：整体偏悲观，把古巴读作总统权力无约束的又一例证。
+## 6. 华尔街日报 The Wall Street Journal
+今日联网搜索限流，未取得可逐字核对的新稿，以下沿用昨日已核对口径，不补写未核实者。
+报道：分析人士称美国打击古巴是警告式打击，意在迫使哈瓦那重启改革谈判而非占领；盟友在联合国未支持美国；市场认为古巴不是重要的油气玩家，芯片出口管制影响更大。（单一来源，尚待确认）
+金句：“a calculated effort to ratchet up the pressure on Havana's leadership”（《Why the U.S. Attacked Cuba》）参考译文：一场旨在加大对哈瓦那领导层压力的精心算计之举。
+观点与态度：报道口径相对中性，重市场反应与战略算计。推断：未见明确社论反对，与纽约时报、大西洋月报的定性形成对照。
+## Anthropic 与 OpenAI
+报道：彭博12月30日市场稿称，马斯克表示 SpaceX 与 Anthropic 已解决双方在 Anthropic AI 模型访问权上的分歧，并反驳纽约时报关于其公司因不当使用被切断的报道；同稿称 Meta 的 Alexandr Wang 就私人活动言论道歉。两家公司官网当日无确认的新发布，OpenAI 当日无值得单列的已核实消息，全部尚待官网确认。
+金句：“Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic's artificial intelligence models”（彭博市场稿）参考译文：埃隆·马斯克表示，SpaceX 与 Anthropic PBC 已解决双方在 Anthropic 人工智能模型访问权上的分歧。
+观点与态度：推断：年末 AI 议题继续从发布转向访问权、监管与问责。]]></description>
+    </item>
     <item>
       <title>美古外交官在联合国就空袭交锋，安理会未采取行动</title>
       <link>https://jacknnnbauer.github.io/feed-news/#unit-288</link>
